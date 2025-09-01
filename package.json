@@ -1,0 +1,50 @@
+{
+  "name": "dotnet-todo-app",
+  "version": "1.0.0",
+  "description": "A todo application with .NET Core backend and Vue.js frontend",
+  "scripts": {
+    "dev": "concurrently \"yarn dev:backend\" \"yarn dev:frontend\"",
+    "dev:backend": "cd backend && dotnet watch run --project TodoApp.API",
+    "dev:frontend": "cd frontend && set -a && source ../.env && set +a&& yarn dev",
+    "build": "yarn build:backend && yarn build:frontend",
+    "build:backend": "cd backend && dotnet build TodoApp.sln",
+    "build:frontend": "cd frontend && yarn build",
+    "test": "yarn test:backend && yarn test:frontend",
+    "test:backend": "cd backend && dotnet test TodoApp.sln",
+    "test:frontend": "cd frontend && yarn test:run",
+    "install:all": "yarn install && cd frontend && yarn install && cd ../backend && dotnet restore",
+    "install:frontend": "cd frontend && yarn install",
+    "install:backend": "cd backend && dotnet restore",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "husky": "^8.0.3",
+    "lint-staged": "^15.2.0"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "lint-staged"
+    }
+  },
+  "lint-staged": {
+    "*.{js,vue,ts}": [
+      "cd frontend && yarn lint"
+    ],
+    "*.{cs,csproj}": [
+      "cd backend && dotnet format"
+    ]
+  },
+  "keywords": [
+    "todo",
+    "dotnet",
+    "vue",
+    "vuetify",
+    "pinia"
+  ],
+  "author": "",
+  "license": "MIT"
+}
