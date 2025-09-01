@@ -11,7 +11,7 @@
     "build:frontend": "cd frontend && yarn build",
     "test": "yarn test:backend && yarn test:frontend",
     "test:backend": "cd backend && dotnet test TodoApp.sln",
-    "test:frontend": "cd frontend && yarn test:run",
+    "test:frontend": "cd frontend && yarn test:e2e",
     "install:all": "yarn install && cd frontend && yarn install && cd ../backend && dotnet restore",
     "install:frontend": "cd frontend && yarn install",
     "install:backend": "cd backend && dotnet restore",
