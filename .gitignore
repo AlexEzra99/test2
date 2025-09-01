@@ -132,3 +132,5 @@ temp/
 
 # Local development
 *.local
+test-results/
+playwright-report/

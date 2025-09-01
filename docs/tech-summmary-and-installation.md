@@ -7,6 +7,7 @@
 - Node.js 23+
 - Yarn 1.22+
 - Docker (optional)
+- Playwright Browsers
 
 ### Local Development
 
@@ -23,6 +24,7 @@
 2. **Install dependencies**
    ```bash
    yarn install:all
+   npx playwright install
    ```
 
 3. **Start both applications**
@@ -34,6 +36,7 @@
    - 🌐 Frontend: http://localhost:5173
    - 🔧 Backend API: http://localhost:5000
    - 📚 Swagger UI: http://localhost:5000/swagger
+   - Seeded user credentials `test-e2e@example.com|FooBar_123`;
 
 ## 🛠️ Development
 
@@ -46,4 +49,18 @@
 ### Testing
 - Backend: xUnit for unit tests
 - Frontend: Component testing with Vitest
+- e2e Playwright
 - API testing with Swagger UI
+
+Units testing
+```bash
+yarn test
+```
+
+End to End testing
+Make sure the backend and frontend are running
+```bash
+yarn dev
+cd frontend
+yarn test:e2e
+```

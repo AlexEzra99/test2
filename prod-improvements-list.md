@@ -2,8 +2,6 @@
 
 ## Front-end:
 - move custom forms into universal components/or library for consistency with input validation, error handling, and loading states.
-- Add Unit tests
-- Add Playwright tests
 - Add Pagination
 - Add Drag and Drop to update item ORder
 - Add Groups/Project Support.

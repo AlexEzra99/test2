@@ -156,7 +156,7 @@
                 </div>
 
                 <div v-else>
-                  <v-list>
+                  <v-list class="todo">
                     <v-list-item
                       v-for="(todo, index) in sortedTodos"
                       :key="todo.id"

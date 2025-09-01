@@ -49,6 +49,7 @@
                       />
                       
                       <v-btn
+                        id="sign-in-button"
                         type="submit"
                         color="primary"
                         variant="elevated"

@@ -15,7 +15,7 @@
 - **Build Tool**: Vite
 - **Styling**: Custom CSS with Inter font family
 
-### Docker Development
+### Docker
 
 1. **Build and start services**
    ```bash
