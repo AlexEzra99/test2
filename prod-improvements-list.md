@@ -1,9 +1,10 @@
 # Things to improve for production:
 
 ## Front-end:
-- move custom forms into universal components/or library for consistency with input validation, error handling, and loading states.
-- Add Pagination
-- Add Drag and Drop to update item ORder
+- Organize forms into universal components/or library for consistency with input validation, error handling, and loading states.
+- Orgranize CSS into base there, add SASS compilator.
+- Add Todo Page Pagination
+- Add Drag and Drop to allow item re-order
 - Add Groups/Project Support.
 - Added user Icon support
 - Convert ToDo app base layout for all gated pages(one more that one page)
@@ -11,7 +12,4 @@
 
 ## Backend:
 - SQLite is not a production-ready database, migrate to a more robust database like PostgreSQL or Similar.
-- soft delete for todos. (archive)
-- pagination for todos.
-- 3-5 seconds delay for undo, while deleting a todo.
-- Added user Icon support
+- Add Soft delete for todos. (archive)

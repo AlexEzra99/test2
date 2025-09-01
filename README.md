@@ -11,8 +11,8 @@ A modern, responsive todo application built with .NET Core backend and Vue.js fr
 
 ### Root Package.json
 - `yarn install:all` - Install all dependencies
-- `yarn dev` - Start both backend and frontend
 - `yarn build` - Build both applications
+- `yarn dev` - Start both backend and frontend
 - `yarn test` - Run tests for both applications
 
 ### Docker Commands
