@@ -20,6 +20,11 @@
    ```bash
    cp .env.example .env
    ```
+   Then export .env file in your terminal
+   ```bash
+   set -a && .env && set +a
+   ```
+
 
 2. **Install dependencies**
    ```bash

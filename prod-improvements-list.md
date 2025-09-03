@@ -2,7 +2,7 @@
 
 ## Front-end:
 - Organize forms into universal components/or library for consistency with input validation, error handling, and loading states.
-- Orgranize CSS into base there, add SASS compilator.
+- Organize CSS into base there, add SASS compilator.
 - Add Todo Page Pagination
 - Add Drag and Drop to allow item re-order
 - Add Groups/Project Support.
